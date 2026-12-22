@@ -23,6 +23,7 @@
   <li><a href="https://github.com/Yousef-Albasel/raytracer" target="_blank">Ray Tracer</a></li>
   <li><a href="https://github.com/Yousef-Albasel/First-Spark" target="_blank">First Spark - Openworld Game with Procediral Content Generation</a></li>
   <li><a href="https://github.com/Yousef-Albasel/Procedural-Trees" target="_blank">Procedural Trees generator using L-Systems (OpenGL C++) </a></li>
+  <li><a href="https://github.com/Yousef-Albasel/Hearth-and-Harvest" target="_blank">SLM Multi-NPC Persona Farming Game (OpenGL C++ | llama.cpp | Qwen) </a></li>
 
 </ul>
 
